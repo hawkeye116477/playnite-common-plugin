@@ -141,6 +141,6 @@ if __name__ == "__main__":
         source_filename=args.source_filename,
         destination_filename=args.destination_filename,
         destination_base_dir=args.destination_base_dir,
-        rename_keys=args.new_prefix,
+        rename_keys=args.rename,
         new_prefix=args.new_prefix
     )
