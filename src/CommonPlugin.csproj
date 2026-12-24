@@ -85,6 +85,7 @@
     <Compile Include="ProcessStarterExtensions.cs" />
     <Compile Include="RelativePath.cs" />
     <Compile Include="RetryHandler.cs" />
+    <Compile Include="TimeSpanExtensions.cs" />
   </ItemGroup>
   <ItemGroup>
     <Compile Include="CommonHelpers.cs" />
