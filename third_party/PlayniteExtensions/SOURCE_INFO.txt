@@ -1,2 +1,2 @@
-Source: https://github.com/JosefNemec/PlayniteExtensions.git
-Commit: b5a78cd385a99d4b5eb36263f239e74265946290
+Source: https://codeberg.org/CrowIsTaken/PlayniteExtensions.git
+Commit: 8da2ff8b666290c395c3072c544fd6e521252f9f

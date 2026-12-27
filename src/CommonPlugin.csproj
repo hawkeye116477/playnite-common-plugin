@@ -82,6 +82,7 @@
     <Compile Include="NumericInput.xaml.cs">
       <DependentUpon>NumericInput.xaml</DependentUpon>
     </Compile>
+    <Compile Include="PendingPlaytime.cs" />
     <Compile Include="ProcessStarterExtensions.cs" />
     <Compile Include="RelativePath.cs" />
     <Compile Include="RetryHandler.cs" />
@@ -99,6 +100,36 @@
     </Compile>
     <Compile Include="..\third_party\PlayniteExtensions\PlayniteRepo\source\Playnite\Common\Xaml.cs">
       <Link>Shared\Playnite\Xaml.cs</Link>
+    </Compile>
+    <Compile Include="..\third_party\PlayniteExtensions\PlayniteRepo\source\playnite\common\FileSystem.cs">
+      <Link>Shared\Playnite\FileSystem.cs</Link>
+    </Compile>
+    <Compile Include="..\third_party\PlayniteExtensions\PlayniteRepo\source\playnite\common\Paths.cs">
+      <Link>Shared\Playnite\Paths.cs</Link>
+    </Compile>
+    <Compile Include="..\third_party\PlayniteExtensions\PlayniteRepo\source\playnite\native\Fileapi.cs">
+      <Link>Shared\Playnite\Native\Fileapi.cs</Link>
+    </Compile>
+    <Compile Include="..\third_party\PlayniteExtensions\PlayniteRepo\source\playnite\native\Kernel32.cs">
+      <Link>Shared\Playnite\Native\Kernel32.cs</Link>
+    </Compile>
+    <Compile Include="..\third_party\PlayniteExtensions\PlayniteRepo\source\playnite\native\Ntdll.cs">
+      <Link>Shared\Playnite\Native\Ntdll.cs</Link>
+    </Compile>
+    <Compile Include="..\third_party\PlayniteExtensions\PlayniteRepo\source\playnite\native\Processthreadsapi.cs">
+      <Link>Shared\Playnite\Native\Processthreadsapi.cs</Link>
+    </Compile>
+    <Compile Include="..\third_party\PlayniteExtensions\PlayniteRepo\source\playnite\native\Shlwapi.cs">
+      <Link>Shared\Playnite\Native\Shlwapi.cs</Link>
+    </Compile>
+    <Compile Include="..\third_party\PlayniteExtensions\PlayniteRepo\source\playnite\native\Winbase.cs">
+      <Link>Shared\Playnite\Native\Winbase.cs</Link>
+    </Compile>
+    <Compile Include="..\third_party\PlayniteExtensions\PlayniteRepo\source\playnite\native\Windef.cs">
+      <Link>Shared\Playnite\Native\Windef.cs</Link>
+    </Compile>
+    <Compile Include="..\third_party\PlayniteExtensions\PlayniteRepo\source\playnite\native\winuser.cs">
+      <Link>Shared\Playnite\Native\winuser.cs</Link>
     </Compile>
   </ItemGroup>
   <ItemGroup>

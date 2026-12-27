@@ -187,6 +187,14 @@ namespace System
             }
         }
 
+        public static byte[] GetSHA256HashByte(this string input)
+        {
+            using (var sha = System.Security.Cryptography.SHA256.Create())
+            {
+                return sha.ComputeHash(Encoding.UTF8.GetBytes(input));
+            }
+        }
+
         public static string GetPathWithoutAllExtensions(string path)
         {
             if (string.IsNullOrEmpty(path))
@@ -339,7 +347,7 @@ namespace System
                 return source;
             }
 
-            return source.TrimEnd(Path.DirectorySeparatorChar) + Path.DirectorySeparatorChar;
+            return source.TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar) + Path.DirectorySeparatorChar;
         }
 
         public static string PrefixWithDirSeparator(this string source)
